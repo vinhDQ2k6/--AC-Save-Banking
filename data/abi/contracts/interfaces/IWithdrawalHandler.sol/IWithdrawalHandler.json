@@ -1,0 +1,50 @@
+[
+    {
+        "inputs": [
+            {
+                "internalType": "uint256",
+                "name": "depositId",
+                "type": "uint256"
+            }
+        ],
+        "name": "withdrawAtMaturity",
+        "outputs": [
+            {
+                "internalType": "uint256",
+                "name": "principalAmount",
+                "type": "uint256"
+            },
+            {
+                "internalType": "uint256",
+                "name": "interestAmount",
+                "type": "uint256"
+            }
+        ],
+        "stateMutability": "nonpayable",
+        "type": "function"
+    },
+    {
+        "inputs": [
+            {
+                "internalType": "uint256",
+                "name": "depositId",
+                "type": "uint256"
+            }
+        ],
+        "name": "withdrawEarly",
+        "outputs": [
+            {
+                "internalType": "uint256",
+                "name": "amountAfterPenalty",
+                "type": "uint256"
+            },
+            {
+                "internalType": "uint256",
+                "name": "penaltyAmount",
+                "type": "uint256"
+            }
+        ],
+        "stateMutability": "nonpayable",
+        "type": "function"
+    }
+]

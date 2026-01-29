@@ -1,0 +1,82 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment Variables
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+.env.*.local
+
+# Hardhat Build Artifacts
+artifacts/
+cache/
+
+# Typechain Generated Files
+typechain/
+/types
+
+# Coverage Reports
+coverage/
+coverage.json
+
+# Compilation Output
+dist/
+build/
+bundle/
+
+# Hardhat Network Files
+.hardhat_network_accounts.json
+
+# VS Code
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Runtime Data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Temporary Files
+tmp/
+.tmp/
+.temp/
+
+# IDE
+.idea/
+*.swp
+*.swo
+
+# Deployment
+.openzeppelin/
+deployments/
+
+# Local Development
+.hardhat/
+
+# Gas Reports
+gas-report.txt
+
+# Contract Sizes
+contract-sizes.json

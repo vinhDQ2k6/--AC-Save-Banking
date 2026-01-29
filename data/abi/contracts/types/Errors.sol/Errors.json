@@ -1,0 +1,216 @@
+[
+    {
+        "inputs": [],
+        "name": "AmountMustBeGreaterThanZero",
+        "type": "error"
+    },
+    {
+        "inputs": [
+            {
+                "internalType": "address",
+                "name": "caller",
+                "type": "address"
+            },
+            {
+                "internalType": "address",
+                "name": "actualOwner",
+                "type": "address"
+            }
+        ],
+        "name": "CallerIsNotDepositOwner",
+        "type": "error"
+    },
+    {
+        "inputs": [
+            {
+                "internalType": "address",
+                "name": "caller",
+                "type": "address"
+            },
+            {
+                "internalType": "address",
+                "name": "authorizedCaller",
+                "type": "address"
+            }
+        ],
+        "name": "CallerIsNotSavingCore",
+        "type": "error"
+    },
+    {
+        "inputs": [
+            {
+                "internalType": "uint256",
+                "name": "attemptedAmount",
+                "type": "uint256"
+            },
+            {
+                "internalType": "uint256",
+                "name": "maximumAllowed",
+                "type": "uint256"
+            }
+        ],
+        "name": "DepositAmountAboveMaximum",
+        "type": "error"
+    },
+    {
+        "inputs": [
+            {
+                "internalType": "uint256",
+                "name": "attemptedAmount",
+                "type": "uint256"
+            },
+            {
+                "internalType": "uint256",
+                "name": "minimumRequired",
+                "type": "uint256"
+            }
+        ],
+        "name": "DepositAmountBelowMinimum",
+        "type": "error"
+    },
+    {
+        "inputs": [
+            {
+                "internalType": "uint256",
+                "name": "requestedDepositId",
+                "type": "uint256"
+            }
+        ],
+        "name": "DepositDoesNotExist",
+        "type": "error"
+    },
+    {
+        "inputs": [
+            {
+                "internalType": "uint256",
+                "name": "depositId",
+                "type": "uint256"
+            },
+            {
+                "internalType": "uint8",
+                "name": "currentStatus",
+                "type": "uint8"
+            }
+        ],
+        "name": "DepositIsNotActive",
+        "type": "error"
+    },
+    {
+        "inputs": [
+            {
+                "internalType": "uint256",
+                "name": "currentTimestamp",
+                "type": "uint256"
+            },
+            {
+                "internalType": "uint256",
+                "name": "maturityTimestamp",
+                "type": "uint256"
+            }
+        ],
+        "name": "DepositNotYetMatured",
+        "type": "error"
+    },
+    {
+        "inputs": [
+            {
+                "internalType": "uint256",
+                "name": "currentTimestamp",
+                "type": "uint256"
+            },
+            {
+                "internalType": "uint256",
+                "name": "gracePeriodEndsAt",
+                "type": "uint256"
+            }
+        ],
+        "name": "DepositStillInGracePeriod",
+        "type": "error"
+    },
+    {
+        "inputs": [
+            {
+                "internalType": "uint16",
+                "name": "rateBasisPoints",
+                "type": "uint16"
+            },
+            {
+                "internalType": "uint16",
+                "name": "maximumAllowed",
+                "type": "uint16"
+            }
+        ],
+        "name": "PlanAnnualRateTooHigh",
+        "type": "error"
+    },
+    {
+        "inputs": [
+            {
+                "internalType": "uint256",
+                "name": "requestedPlanId",
+                "type": "uint256"
+            }
+        ],
+        "name": "PlanDoesNotExist",
+        "type": "error"
+    },
+    {
+        "inputs": [
+            {
+                "internalType": "uint256",
+                "name": "planId",
+                "type": "uint256"
+            }
+        ],
+        "name": "PlanIsNotEnabled",
+        "type": "error"
+    },
+    {
+        "inputs": [
+            {
+                "internalType": "uint16",
+                "name": "termLengthInDays",
+                "type": "uint16"
+            },
+            {
+                "internalType": "string",
+                "name": "reason",
+                "type": "string"
+            }
+        ],
+        "name": "PlanTermLengthInvalid",
+        "type": "error"
+    },
+    {
+        "inputs": [
+            {
+                "internalType": "uint256",
+                "name": "requestedAmount",
+                "type": "uint256"
+            },
+            {
+                "internalType": "uint256",
+                "name": "availableBalance",
+                "type": "uint256"
+            }
+        ],
+        "name": "VaultInsufficientLiquidity",
+        "type": "error"
+    },
+    {
+        "inputs": [],
+        "name": "VaultOperationsArePaused",
+        "type": "error"
+    },
+    {
+        "inputs": [
+            {
+                "internalType": "string",
+                "name": "parameterName",
+                "type": "string"
+            }
+        ],
+        "name": "ZeroAddressNotAllowed",
+        "type": "error"
+    }
+]
